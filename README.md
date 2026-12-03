@@ -1,2 +1,2 @@
 # marketing-dashboard
-Marketing analytics dashboard
+Service component.
